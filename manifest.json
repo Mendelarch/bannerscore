@@ -1,0 +1,17 @@
+{
+  "name": "BannerScore \u2014 As-Salam SS3",
+  "short_name": "BannerScore",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3f8f8",
+  "theme_color": "#102b45",
+  "description": "Advanced Web Design banner assessment",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
